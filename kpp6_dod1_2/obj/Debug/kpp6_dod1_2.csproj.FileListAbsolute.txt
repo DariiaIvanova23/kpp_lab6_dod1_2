@@ -1,0 +1,10 @@
+D:\kpp\kpp6_dod1_2\bin\Debug\kpp6_dod1_2.exe.config
+D:\kpp\kpp6_dod1_2\bin\Debug\kpp6_dod1_2.exe
+D:\kpp\kpp6_dod1_2\bin\Debug\kpp6_dod1_2.pdb
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.csproj.AssemblyReference.cache
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.Form1.resources
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.Properties.Resources.resources
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.csproj.GenerateResource.cache
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.csproj.CoreCompileInputs.cache
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.exe
+D:\kpp\kpp6_dod1_2\obj\Debug\kpp6_dod1_2.pdb
